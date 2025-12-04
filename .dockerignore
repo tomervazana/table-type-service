@@ -1,0 +1,12 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+.git
+.gitignore
+Dockerfile
+tests
+
+files_and_yolo_model_4_ai_engineer_assignment/

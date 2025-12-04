@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Virtualenv / env
+.venv/
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# Model weights / large artifacts
+*.pt
+models/*.pt
+
+# Assignment bundle (do NOT track)
+files_and_yolo_model_4_ai_engineer_assignment/
+files_and_yolo_model_4_ai_engineer_assignment/**
